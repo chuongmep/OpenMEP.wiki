@@ -1,4 +1,4 @@
-- You can use PythonScript with Open MEP, Example : 
+# Example : 
 
 ```py
 # Load the Python Standard and DesignScript Libraries
@@ -12,7 +12,7 @@ OUT =dir(d)
 ```
 ![image](https://user-images.githubusercontent.com/31106432/220230630-7897acfb-547e-460b-b418-cf363f19ae6d.png)
 
-- Example Create a Pipe With Node And Python Script :
+# Example Create a Pipe
 
 ``` py
 # Load the Python Standard and DesignScript Libraries
