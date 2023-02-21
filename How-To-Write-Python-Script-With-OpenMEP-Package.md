@@ -1,4 +1,4 @@
-# Example : 
+# Interactive with OpenMEP package use Python Script
 
 ```py
 # Load the Python Standard and DesignScript Libraries
